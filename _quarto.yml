@@ -3,7 +3,7 @@ project:
 
 website:
   description: "A blog built with Quarto"
-  site-url:   site-url: "https://lvganju1.github.io/Blog/"
+  site-url: "https://lvganju1.github.io/Blog/"
   title: "Home"
   navbar:
     right:
