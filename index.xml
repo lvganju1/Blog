@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Home</title>
+<link>https://lvganju1.github.io/Blog/</link>
+<atom:link href="https://lvganju1.github.io/Blog/index.xml" rel="self" type="application/rss+xml"/>
+<description>A blog built with Quarto</description>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Wed, 23 Dec 2026 16:00:00 GMT</lastBuildDate>
+<item>
+  <title>傅里叶笔记：一个双频信号</title>
+  <link>https://lvganju1.github.io/Blog/posts/fourier-note/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://lvganju1.github.io/Blog/posts/fourier-note/fourier waves.png" class="img-fluid figure-img" style="width:65.0%"></p>
+<figcaption>不同频率的正弦波叠加</figcaption>
+</figure>
+</div>
+<section id="信号定义" class="level2">
+<h2 class="anchored" data-anchor-id="信号定义">信号定义</h2>
+<p>令 <img src="https://latex.codecogs.com/png.latex?x%20%5Cin%20%5B0,%202%5Cpi%5D">。我们用两个正弦分量构造一个周期信号。</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Af(x)%20=%20%5Csin(2x)%20+%200.6%5Csin(8x)%0A"></p>
+</section>
+<section id="观察" class="level2">
+<h2 class="anchored" data-anchor-id="观察">观察</h2>
+<section id="振幅与频率" class="level3">
+<h3 class="anchored" data-anchor-id="振幅与频率">振幅与频率</h3>
+<ul>
+<li><strong>低频分量</strong> <img src="https://latex.codecogs.com/png.latex?%5Csin(2x)"> 在给定区间内振荡 2 次。</li>
+<li><strong>高频分量</strong> <img src="https://latex.codecogs.com/png.latex?0.6%5Csin(8x)"> 在给定区间内振荡 8 次。</li>
+</ul>
+</section>
+</section>
+<section id="python-表达式" class="level2">
+<h2 class="anchored" data-anchor-id="python-表达式">Python 表达式</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">from</span> math <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> sin</span>
+<span id="cb1-2"></span>
+<span id="cb1-3"><span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">def</span> signal(x):</span>
+<span id="cb1-4">    <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">return</span> sin(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> x) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.6</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> sin(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> x)</span></code></pre></div></div>
+
+
+</section>
+
+ ]]></description>
+  <category>数学</category>
+  <category>傅里叶分析</category>
+  <guid>https://lvganju1.github.io/Blog/posts/fourier-note/</guid>
+  <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://lvganju1.github.io/Blog/posts/fourier-note/fourier waves.png" medium="image" type="image/png" height="96" width="144"/>
+</item>
+</channel>
+</rss>

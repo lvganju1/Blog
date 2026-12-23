@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "lvganju",
+    "section": "",
+    "text": "学生"
+  },
+  {
+    "objectID": "posts/fourier-note/index.html",
+    "href": "posts/fourier-note/index.html",
+    "title": "傅里叶笔记：一个双频信号",
+    "section": "",
+    "text": "不同频率的正弦波叠加"
+  },
+  {
+    "objectID": "posts/fourier-note/index.html#信号定义",
+    "href": "posts/fourier-note/index.html#信号定义",
+    "title": "傅里叶笔记：一个双频信号",
+    "section": "信号定义",
+    "text": "信号定义\n令 \\(x \\in [0, 2\\pi]\\)。我们用两个正弦分量构造一个周期信号。\n\\[\nf(x) = \\sin(2x) + 0.6\\sin(8x)\n\\]"
+  },
+  {
+    "objectID": "posts/fourier-note/index.html#观察",
+    "href": "posts/fourier-note/index.html#观察",
+    "title": "傅里叶笔记：一个双频信号",
+    "section": "观察",
+    "text": "观察\n\n振幅与频率\n\n低频分量 \\(\\sin(2x)\\) 在给定区间内振荡 2 次。\n高频分量 \\(0.6\\sin(8x)\\) 在给定区间内振荡 8 次。"
+  },
+  {
+    "objectID": "posts/fourier-note/index.html#python-表达式",
+    "href": "posts/fourier-note/index.html#python-表达式",
+    "title": "傅里叶笔记：一个双频信号",
+    "section": "Python 表达式",
+    "text": "Python 表达式\nfrom math import sin\n\ndef signal(x):\n    return sin(2 * x) + 0.6 * sin(8 * x)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "浓郁的绿柑橘",
+    "section": "",
+    "text": "傅里叶笔记：一个双频信号\n\n\n\n数学\n\n傅里叶分析\n\n\n\n\n在 \\(x \\in [0, 2\\pi]\\) 上，用一张配图和一个双频信号，看看两个不同频率的正弦波如何叠加。\n\n\n\n\n\n\nDec 24, 2026\n\n\n\n\n\nNo matching items"
+  }
+]
