@@ -1,0 +1,15 @@
+---
+title: "lvganju"
+image: profile.jpg
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/lvganju1
+    - icon: twitter-x
+      text: X
+      href: https://x.com/lvganju
+---
+
+About this blog

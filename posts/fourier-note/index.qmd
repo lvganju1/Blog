@@ -1,0 +1,37 @@
+---
+title: "傅里叶笔记：一个双频信号"
+description: '在 $x \in [0, 2\pi]$ 上，用一张配图和一个双频信号，看看两个不同频率的正弦波如何叠加。'
+date: "2026-12-24"
+categories:
+  - 数学
+  - 傅里叶分析
+image: "fourier waves.png"
+toc : true
+---
+
+![不同频率的正弦波叠加](<fourier waves.png>){width=65%}
+
+
+## 信号定义
+
+令 $x \in [0, 2\pi]$。我们用两个正弦分量构造一个周期信号。
+
+$$
+f(x) = \sin(2x) + 0.6\sin(8x)
+$$
+
+## 观察
+
+### 振幅与频率
+
+- **低频分量** $\sin(2x)$ 在给定区间内振荡 2 次。
+- **高频分量** $0.6\sin(8x)$ 在给定区间内振荡 8 次。
+
+## Python 表达式
+
+```python
+from math import sin
+
+def signal(x):
+    return sin(2 * x) + 0.6 * sin(8 * x)
+```

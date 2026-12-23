@@ -1,0 +1,20 @@
+/* css styles */
+
+.navbar .nav-link[href$="about.html"]::before {
+  content: "";
+  display: inline-block;
+  width: 1.4em;
+  height: 1.4em;
+  margin-right: 0.1em;
+  vertical-align: middle;
+  border-radius: 50%;
+  background: url("profile.jpg") center / cover no-repeat;
+}
+
+#listing-listing .quarto-post .thumbnail {
+  flex-basis: 18%;
+}
+
+main.content figure:not(.quarto-float-tbl) > figcaption {
+  text-align: center;
+}
